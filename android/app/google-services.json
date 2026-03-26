@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "675528617735",
+    "project_id": "petadopt-fb6c4",
+    "storage_bucket": "petadopt-fb6c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675528617735:android:8efdac344fad1048335fa2",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8oH7tw1hVfsUaKFni_4fCM_BfsC302BI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675528617735:android:5080d3c36a3dd13d335fa2",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8oH7tw1hVfsUaKFni_4fCM_BfsC302BI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
